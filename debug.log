@@ -1,0 +1,18 @@
+11:25AM DEBU <cmd/root.go:65> Logging to debug.log
+11:25AM DEBU <cmd/root.go:67> Running in repo repo=C:\Users\zaino\simplepi
+11:25AM DEBU <keys/keys.go:208> Rebinding universal keys keys=[]
+11:25AM DEBU <theme/theme.go:171> Parsing theme config="&{Ui:{SectionsShowCount:true Table:{ShowSeparator:true Compact:false}} Colors:0xc0001307e0 Icons:<nil>}" theme="&{SelectedBackground:{Light:#363a4f Dark:#363a4f} PrimaryBorder:{Light:#ee99a0 Dark:#ee99a0} FaintBorder:{Light:#363a4f Dark:#363a4f} SecondaryBorder:{Light:#494d64 Dark:#494d64} FaintText:{Light:#b8c0e0 Dark:#b8c0e0} PrimaryText:{Light:#cad3f5 Dark:#cad3f5} SecondaryText:{Light:#ee99a0 Dark:#ee99a0} InvertedText:{Light:#181926 Dark:#181926} SuccessText:{Light:#a6da95 Dark:#a6da95} WarningText:{Light:#eed49f Dark:#eed49f} ErrorText:{Light:#ed8796 Dark:#ed8796} NewContributorIconColor:{Light:077 Dark:077} ContributorIconColor:{Light:075 Dark:075} CollaboratorIconColor:{Light:178 Dark:178} MemberIconColor:{Light:178 Dark:178} OwnerIconColor:{Light:178 Dark:178} UnknownRoleIconColor:{Light:178 Dark:178} NewContributorIcon:\U000f0394 ContributorIcon:\uedc6 CollaboratorIcon:\uedcf MemberIcon:\uf42b OwnerIcon:\U000f11d0 UnknownRoleIcon:\U000f1421}"
+11:25AM DEBU <tui/ui.go:78> Starting task id="fetching_prs_1_2026-03-22 11:25:26.2361775 -0600 MDT m=+0.210428001"
+11:25AM DEBU <tui/ui.go:78> Starting task id="fetching_prs_2_2026-03-22 11:25:26.3820305 -0600 MDT m=+0.356281001"
+11:25AM DEBU <tui/ui.go:78> Starting task id="fetching_prs_3_2026-03-22 11:25:26.5312616 -0600 MDT m=+0.505512101"
+11:25AM DEBU <data/prapi.go:276> Fetching PRs query="repo:xavierfingers/simplepi is:open involves:@me -author:@me" limit=20 endCursor=<nil>
+11:25AM DEBU <data/prapi.go:276> Fetching PRs query="repo:xavierfingers/simplepi is:open author:@me" limit=20 endCursor=<nil>
+11:25AM DEBU <data/prapi.go:276> Fetching PRs query="repo:xavierfingers/simplepi is:open review-requested:@me" limit=20 endCursor=<nil>
+11:25AM DEBU <data/prapi.go:281> Successfully fetched PRs count=0
+11:25AM DEBU <tui/ui.go:544> Task finished id="fetching_prs_1_2026-03-22 11:25:26.2361775 -0600 MDT m=+0.210428001"
+11:25AM DEBU <data/prapi.go:281> Successfully fetched PRs count=0
+11:25AM DEBU <tui/ui.go:544> Task finished id="fetching_prs_2_2026-03-22 11:25:26.3820305 -0600 MDT m=+0.356281001"
+11:25AM DEBU <data/prapi.go:281> Successfully fetched PRs count=0
+11:25AM DEBU <tui/ui.go:544> Task finished id="fetching_prs_3_2026-03-22 11:25:26.5312616 -0600 MDT m=+0.505512101"
+11:26AM DEBU <tui/ui.go:172> Key pressed key="\x00"
+11:26AM DEBU <tui/ui.go:172> Key pressed key=ctrl+c
